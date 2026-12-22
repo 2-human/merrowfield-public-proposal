@@ -12,6 +12,7 @@
 .xl-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px;margin:18px 0}
 .xl-card{background:var(--hub-card);border:1px solid var(--hub-line);border-radius:10px;padding:16px 18px}
 .xl-card h3{font-size:15px;margin:0 0 6px}.xl-card p{margin:0;color:var(--hub-mute);font-size:13.5px;line-height:1.55}
+.xl-card ul{margin:0;padding-left:16px;color:var(--hub-mute);font-size:13.5px;line-height:1.5}.xl-card li{margin:0 0 6px}.xl-card .xl-card__go{margin-top:10px}.xl-card__go a{color:var(--hub-ink)}
 .xl-card .xl-tag{display:inline-block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--hub-mute);margin-bottom:6px}
 .xl-table{width:100%;border-collapse:collapse;font-size:14px;margin:14px 0;background:var(--hub-card);border:1px solid var(--hub-line);border-radius:10px;overflow:hidden}
 .xl-table th,.xl-table td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--hub-line);vertical-align:top}
