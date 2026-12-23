@@ -193,3 +193,11 @@ a.xl-card{display:block;text-decoration:none;color:inherit}a.xl-card:hover{borde
 .ai-proof{border-left:3px solid var(--hub-ink);padding-left:18px;margin:26px 0}.ai-pair+*,.md[data-media] .xl-st__key{margin-top:14px}.ai-proof h2{margin-top:0}
 @media (max-width:900px){.ai-pair{grid-template-columns:1fr;gap:12px}.ai-win .md-chat{min-height:120px;max-height:320px}}
 @media (min-width:900px){.xl-grid:has(>:nth-child(7):last-child)>:last-child{grid-column:1/-1}}
+/* Book a Call: always in view at the foot of the menu, in the shape of the button on nsc.agency */
+.app-nav{display:flex;flex-direction:column;padding-bottom:0}
+.app-nav>*{flex:0 0 auto}
+.app-nav .nav-foot{position:sticky;bottom:0;z-index:1;margin:auto -10px 0;padding:12px 16px 14px;background:var(--hub-card)}
+.app-nav .xl-book{display:block;padding:11px 16px;border:1px solid var(--hub-ink);background:var(--hub-ink);color:#fff;text-align:center;text-decoration:none;font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
+.app-nav .xl-book:hover{background:transparent;color:var(--hub-ink)}
+.app-nav .xl-book:focus-visible{outline:2px solid var(--hub-ink);outline-offset:3px}
+@media (max-width:900px){.app-nav .nav-foot{padding-bottom:calc(14px + env(safe-area-inset-bottom))}}
