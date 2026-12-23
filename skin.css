@@ -180,3 +180,16 @@ a.xl-card{display:block;text-decoration:none;color:inherit}a.xl-card:hover{borde
 @media (max-width:900px){.md-pair,.md-guide,.md-back{grid-template-columns:1fr;gap:12px}}
 @media (max-width:700px){.md-rec,.md-compose{grid-template-columns:1fr}.md-rec__l{border-right:0;border-bottom:1px solid var(--hub-line)}.md-inbox{grid-template-columns:1fr;height:auto}.md-inbox__m{height:400px}.md-inbox__r{border-left:0;border-top:1px solid var(--hub-line)}.md-bar{grid-template-columns:1fr;gap:3px}.md-tip{left:0}.md-q,.md-serp{padding-left:14px;padding-right:14px}.md-cal>div{min-height:60px;padding:4px}.md-cal span{font-size:10px;padding:3px}}
 @media (prefers-reduced-motion:reduce){.md *{transition:none!important}}
+
+/* Claude and AI agents: a conversation beside a HubSpot screen */
+.md-guide .pt-strip{margin:0 0 12px}.md-guide .pt-btn+.pt-btn{margin-top:8px}
+.ai-pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:18px;align-items:stretch}
+.ai-win{display:flex;flex-direction:column}.ai-win .md-hub__bar{background:#8a4b32}.ai-win .md-hub__bar span{color:#f7e9e2}.ai-win .md-chat{min-height:300px;max-height:440px}.ai-win .md-b{max-width:90%}
+.ai-tool{align-self:flex-start;font-size:12px;color:var(--hub-mute);border-left:2px solid #8a4b32;padding:1px 0 1px 9px}
+.ai-ask .md-hub__bar{background:var(--hub-ink)}
+.ai-item{display:flex;gap:11px;align-items:flex-start;border:1px solid var(--hub-line);border-radius:9px;padding:11px 13px;margin:0 0 8px;cursor:pointer}.ai-item:hover,.ai-item:has(:checked){border-color:var(--hub-ink)}.ai-item input{margin:3px 0 0;flex:0 0 auto;accent-color:var(--hub-ink)}.ai-item b{display:block;font-weight:500}
+.ai-t th{text-align:left;font-weight:500;font-size:12px;color:var(--hub-mute);padding:0 8px 8px 0}.ai-t td:not(:first-child){font-weight:500}.ai-t .off td{color:var(--hub-mute);font-weight:400}.ai-t tr:first-child td{border-top:0}
+.ai-doc{border:1px solid var(--hub-line);border-radius:9px;padding:16px 18px;margin:0 0 10px}.ai-doc em{font-style:normal;font-size:11.5px;border:1px solid var(--hub-ink);border-radius:20px;padding:2px 9px}.ai-doc h4{font-family:var(--hub-font-head);font-weight:400;font-size:20px;margin:10px 0 6px}.ai-doc p{margin:0 0 8px;line-height:1.55}.ai-mark{background:#fbeed0;border-radius:5px;padding:6px 9px}
+.ai-proof{border-left:3px solid var(--hub-ink);padding-left:18px;margin:26px 0}.ai-pair+*,.md[data-media] .xl-st__key{margin-top:14px}.ai-proof h2{margin-top:0}
+@media (max-width:900px){.ai-pair{grid-template-columns:1fr;gap:12px}.ai-win .md-chat{min-height:120px;max-height:320px}}
+@media (min-width:900px){.xl-grid:has(>:nth-child(7):last-child)>:last-child{grid-column:1/-1}}
